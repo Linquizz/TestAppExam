@@ -4,7 +4,7 @@ using System.Text;
 
 namespace TestAppExam
 {
-    internal class Calculator
+    public class Calculator
     {
         public int Add(int a, int b)
         {
